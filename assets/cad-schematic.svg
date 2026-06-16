@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">CAD 自动化脱敏示意图</title>
+  <desc id="desc">参数化刀具轮廓和尺寸标注的非真实示意图。</desc>
+  <rect width="720" height="420" fill="#eef3ef"/>
+  <rect x="52" y="50" width="616" height="320" rx="10" fill="#ffffff" stroke="#d9e0d9" stroke-width="3"/>
+  <line x1="110" y1="278" x2="610" y2="278" stroke="#1c2420" stroke-width="4"/>
+  <path d="M140 250 L255 250 L292 210 L438 210 L475 250 L580 250" fill="none" stroke="#1f7a6d" stroke-width="8" stroke-linejoin="round"/>
+  <line x1="140" y1="168" x2="580" y2="168" stroke="#c98521" stroke-width="3"/>
+  <line x1="140" y1="154" x2="140" y2="182" stroke="#c98521" stroke-width="3"/>
+  <line x1="580" y1="154" x2="580" y2="182" stroke="#c98521" stroke-width="3"/>
+  <text x="327" y="145" fill="#8a5a0a" font-family="Arial, sans-serif" font-size="24" font-weight="700">L</text>
+  <line x1="255" y1="304" x2="475" y2="304" stroke="#5d7c45" stroke-width="3"/>
+  <line x1="255" y1="290" x2="255" y2="318" stroke="#5d7c45" stroke-width="3"/>
+  <line x1="475" y1="290" x2="475" y2="318" stroke="#5d7c45" stroke-width="3"/>
+  <text x="352" y="342" fill="#405b30" font-family="Arial, sans-serif" font-size="22" font-weight="700">F</text>
+  <text x="96" y="92" fill="#11584f" font-family="Arial, sans-serif" font-size="24" font-weight="700">Desensitized CAD Workflow</text>
+  <text x="96" y="126" fill="#4f5f57" font-family="Arial, sans-serif" font-size="18">standard query · rule check · editable drawing</text>
+</svg>

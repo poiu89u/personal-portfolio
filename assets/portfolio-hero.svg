@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-labelledby="title desc">
+  <title id="title">作品集模块示意图</title>
+  <desc id="desc">AI 知识库、CAD 自动化、在线简历三个模块汇入二维码入口。</desc>
+  <rect width="900" height="680" fill="#f7f8f5"/>
+  <rect x="68" y="68" width="764" height="544" rx="22" fill="#ffffff" stroke="#d9e0d9" stroke-width="3"/>
+  <rect x="112" y="116" width="260" height="156" rx="14" fill="#e9f4f1" stroke="#8bc3bb"/>
+  <rect x="112" y="306" width="260" height="156" rx="14" fill="#fbf1de" stroke="#d5a65a"/>
+  <rect x="528" y="178" width="260" height="232" rx="14" fill="#eef3ef" stroke="#8fa77b"/>
+  <text x="144" y="174" fill="#11584f" font-family="Arial, sans-serif" font-size="28" font-weight="700">AI Knowledge</text>
+  <text x="144" y="216" fill="#4f5f57" font-family="Arial, sans-serif" font-size="20">卡片 · 搜索 · 复习</text>
+  <text x="144" y="364" fill="#8a5a0a" font-family="Arial, sans-serif" font-size="28" font-weight="700">CAD Automation</text>
+  <text x="144" y="406" fill="#4f5f57" font-family="Arial, sans-serif" font-size="20">规则 · 出图 · 元数据</text>
+  <text x="574" y="254" fill="#405b30" font-family="Arial, sans-serif" font-size="28" font-weight="700">Resume Gate</text>
+  <text x="574" y="296" fill="#4f5f57" font-family="Arial, sans-serif" font-size="20">公开摘要 · 按需提供</text>
+  <path d="M380 194 C445 194 468 224 520 246" fill="none" stroke="#1f7a6d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M380 384 C454 384 470 348 520 320" fill="none" stroke="#c98521" stroke-width="6" stroke-linecap="round"/>
+  <rect x="360" y="506" width="180" height="56" rx="12" fill="#1f7a6d"/>
+  <text x="398" y="542" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="700">QR Entry</text>
+  <path d="M590 416 C570 478 532 498 510 506" fill="none" stroke="#5d7c45" stroke-width="6" stroke-linecap="round"/>
+</svg>
