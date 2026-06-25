@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" role="img" aria-labelledby="title desc">
+  <title id="title">CAD quick image workflow</title>
+  <desc id="desc">A sanitized engineering workflow diagram for selecting images, converting BMP files, and embedding OLE objects in CAD.</desc>
+  <rect width="920" height="640" fill="#f7f8f5"/>
+  <path d="M80 92h760v456H80z" fill="#fff" stroke="#d9e0d9" stroke-width="2"/>
+  <path d="M120 132h680v376H120z" fill="#fbfcfa" stroke="#d9e0d9" stroke-width="1.5"/>
+  <g stroke="#e5ebe5" stroke-width="1">
+    <path d="M160 132v376M200 132v376M240 132v376M280 132v376M320 132v376M360 132v376M400 132v376M440 132v376M480 132v376M520 132v376M560 132v376M600 132v376M640 132v376M680 132v376M720 132v376M760 132v376"/>
+    <path d="M120 172h680M120 212h680M120 252h680M120 292h680M120 332h680M120 372h680M120 412h680M120 452h680M120 492h680"/>
+  </g>
+  <g fill="#1c2420" font-family="Microsoft YaHei, Arial, sans-serif" letter-spacing="0">
+    <text x="80" y="58" font-size="24" font-weight="700">CAD 快速插图自动化流程</text>
+    <text x="80" y="590" font-size="16" fill="#4f5f57">公开展示仅保留流程，不包含真实图纸、客户名称、源码和私有仓库地址。</text>
+  </g>
+  <g>
+    <rect x="154" y="214" width="164" height="176" rx="8" fill="#ffffff" stroke="#1f7a6d" stroke-width="3"/>
+    <path d="M178 254h116M178 286h84M178 318h104" stroke="#1f7a6d" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="282" cy="356" r="18" fill="#c98521"/>
+    <text x="162" y="424" fill="#1c2420" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700">批量选择图片</text>
+  </g>
+  <g>
+    <path d="M344 300h86" stroke="#5d7c45" stroke-width="6" stroke-linecap="round"/>
+    <path d="M430 300l-18-14v28z" fill="#5d7c45"/>
+  </g>
+  <g>
+    <rect x="458" y="214" width="164" height="176" rx="8" fill="#ffffff" stroke="#5d7c45" stroke-width="3"/>
+    <rect x="493" y="250" width="94" height="94" rx="4" fill="#eef3ef" stroke="#5d7c45" stroke-width="2"/>
+    <path d="M508 318l26-30 18 20 18-24 16 34z" fill="#1f7a6d"/>
+    <text x="482" y="424" fill="#1c2420" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700">转换 RGB BMP</text>
+  </g>
+  <g>
+    <path d="M648 300h86" stroke="#5d7c45" stroke-width="6" stroke-linecap="round"/>
+    <path d="M734 300l-18-14v28z" fill="#5d7c45"/>
+  </g>
+  <g>
+    <rect x="666" y="172" width="134" height="74" rx="6" fill="#1f7a6d"/>
+    <rect x="666" y="264" width="134" height="126" rx="8" fill="#ffffff" stroke="#1f7a6d" stroke-width="3"/>
+    <path d="M690 296h86M690 326h58M690 356h74" stroke="#1f7a6d" stroke-width="8" stroke-linecap="round"/>
+    <text x="692" y="218" fill="#ffffff" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700">CAD</text>
+    <text x="672" y="424" fill="#1c2420" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700">OLE 嵌入图纸</text>
+  </g>
+</svg>

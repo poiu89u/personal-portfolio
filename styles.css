@@ -338,6 +338,101 @@ h3 {
   font-weight: 900;
 }
 
+.cad-case-section {
+  max-width: 1180px;
+}
+
+.cad-case-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(360px, 1.1fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.cad-case-copy {
+  padding: 0;
+}
+
+.cad-case-copy > p,
+.case-points,
+.cad-test-strip p,
+.cad-case-visual figcaption {
+  color: var(--soft-ink);
+}
+
+.case-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.case-metrics div {
+  min-height: 98px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.case-metrics dt {
+  color: var(--teal-dark);
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.case-metrics dd {
+  margin: 7px 0 0;
+  color: var(--soft-ink);
+  font-size: 13px;
+}
+
+.case-points {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.case-points li + li {
+  margin-top: 7px;
+}
+
+.cad-case-visual {
+  margin: 0;
+}
+
+.cad-case-visual img {
+  width: 100%;
+  aspect-ratio: 23 / 16;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  object-fit: contain;
+}
+
+.cad-case-visual figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.cad-test-strip {
+  display: grid;
+  grid-template-columns: minmax(260px, 420px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.cad-test-strip img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  object-fit: cover;
+}
+
 .resume-section {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
@@ -421,7 +516,9 @@ h3 {
 @media (max-width: 900px) {
   .hero,
   .resume-section,
-  .qr-row {
+  .qr-row,
+  .cad-case-layout,
+  .cad-test-strip {
     grid-template-columns: 1fr;
   }
 
@@ -479,6 +576,10 @@ h3 {
   }
 
   .hero-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .case-metrics {
     grid-template-columns: 1fr;
   }
 }

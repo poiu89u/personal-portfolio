@@ -19,6 +19,7 @@
       <nav class="nav" aria-label="页面导航">
         <a href="#capabilities">能力</a>
         <a href="#projects">作品</a>
+        <a href="#cad-quick-image">CAD案例</a>
         <a href="#resume">简历</a>
         <a href="#contact">联系</a>
       </nav>
@@ -136,6 +137,58 @@
               <li>保留隐私边界与后续简历替换入口</li>
             </ul>
           </article>
+        </div>
+      </section>
+
+      <section id="cad-quick-image" class="section cad-case-section" aria-labelledby="cad-case-title">
+        <div class="section-heading">
+          <p class="eyebrow">Private Engineering Case</p>
+          <h2 id="cad-case-title">CAD 快速插图自动化</h2>
+          <p>
+            私有工具，仅展示能力：批量选择图片，自动转为 CAD 更稳定的 BMP 格式，再通过 OLE 嵌入当前图纸。公开页面不提供源码、文件入口、客户图纸或内部路径。
+          </p>
+        </div>
+        <div class="cad-case-layout">
+          <div class="cad-case-copy">
+            <span class="project-tag">私有工具 / 仅展示</span>
+            <h3>批量选图 → 自动转换 → OLE 真正嵌入</h3>
+            <p>
+              这个案例解决的是 CAD 图纸插入图片后容易丢图、重复处理耗时、电脑环境不一致的问题。工具把图片处理逻辑、AutoCAD 连接检查和安全测试拆开，方便自己维护，也能避免公开敏感图纸。
+            </p>
+            <dl class="case-metrics" aria-label="CAD 快速插图能力摘要">
+              <div>
+                <dt>AutoCAD 2022</dt>
+                <dd>本机环境检查通过</dd>
+              </div>
+              <div>
+                <dt>13 项</dt>
+                <dd>自动化单元测试</dd>
+              </div>
+              <div>
+                <dt>2 种</dt>
+                <dd>直接插入 / 快捷键模式</dd>
+              </div>
+            </dl>
+            <ul class="case-points">
+              <li>支持多选图片，自动等比缩放并转换为 RGB BMP。</li>
+              <li>依赖安装、环境检查、自测模式分离，便于换电脑后排查。</li>
+              <li>CAD 真机测试使用临时空白图纸，不保存、不触碰业务图纸。</li>
+              <li>私有 GitHub 仓库保存源码；公开网页只展示脱敏流程。</li>
+            </ul>
+          </div>
+          <figure class="cad-case-visual">
+            <img src="assets/cad-quick-image-workflow.svg" alt="CAD 快速插图流程：选择图片、转换 BMP、OLE 嵌入 CAD" />
+            <figcaption>脱敏流程图：不包含真实图纸、客户信息、源码或私有仓库地址。</figcaption>
+          </figure>
+        </div>
+        <div class="cad-test-strip" aria-label="CAD 快速插图验证摘要">
+          <img src="assets/cad-quick-image-test.webp" alt="CAD 快速插图测试示意图，使用空白图纸和生成图片" />
+          <div>
+            <h3>验证边界</h3>
+            <p>
+              已完成图片转换、环境检查和语法验证；公开展示图使用生成的测试画面，不使用真实项目图纸。完整工具由本人私有保存，需要时可在本机运行。
+            </p>
+          </div>
         </div>
       </section>
 
